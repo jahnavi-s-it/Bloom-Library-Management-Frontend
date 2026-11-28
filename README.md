@@ -40,7 +40,7 @@ Follow these steps to run the project locally:
 
 1. Clone the repository:
    
-   git clone https://github.com/jahnavi-s-it/bloom-Library-Management-.git
+   git clone https:[//github.com/jahnavi-s-it/bloom-Library-Management-.git](https://github.com/jahnavi-s-it/Bloom-Library-Management-Frontend.git)
 
 2. Open the project folder.
 
